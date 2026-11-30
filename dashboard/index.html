@@ -70,7 +70,7 @@
     <meta name="description" content="Dashboard de emprego no agronegocio do Parana - dados CAGED por municipio, cadeia produtiva e atividade economica. Admissoes, demissoes e saldo de empregos formais no setor agropecuario." />
     <meta name="robots" content="index,follow" />
     <meta name="keywords" content="emprego agronegocio Parana, CAGED agropecuaria, dashboard emprego rural, mercado trabalho agro, admissoes demissoes agro, saldo empregos rurais, emprego formal agricultura, emprego pecuaria Parana, cadeias produtivas emprego, CNAE agropecuaria, emprego por municipio Parana, dados MTE agro, agricultural employment Brazil, farm jobs dashboard, rural labor market, agribusiness employment, employment data agriculture, empleo agropecuario, mercado laboral rural, empleo formal agricultura" />
-    <meta name="author" content="Avner Gomes" />
+    <meta name="author" content="IDR-Paraná" />
     <meta name="geo.region" content="BR-PR" />
     <meta name="geo.placename" content="Parana, Brasil" />
     <link rel="canonical" href="https://avnergomes.github.io/emprego-agro-parana/" />
@@ -101,24 +101,8 @@
       "operatingSystem": "Web",
       "offers": { "@type": "Offer", "price": "0", "priceCurrency": "BRL" },
       "areaServed": { "@type": "AdministrativeArea", "name": "Parana", "addressCountry": "BR" },
-      "author": { "@type": "Person", "name": "Avner Gomes", "url": "https://avnergomes.github.io/portfolio/" },
+      "publisher": { "@type": "GovernmentOrganization", "name": "IDR-Paraná - Instituto de Desenvolvimento Rural do Paraná - IAPAR-EMATER", "url": "https://www.idrparana.pr.gov.br/" },
       "keywords": ["emprego agronegocio", "CAGED agropecuaria", "dashboard emprego rural", "mercado trabalho agro", "agricultural employment", "farm jobs dashboard"]
-    }
-    </script>
-    <!-- JSON-LD: Person canonical reference (batch SEO) -->
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "Person",
-      "@id": "https://avnergomes.github.io/portfolio/#person",
-      "name": "Avner Paes Gomes",
-      "alternateName": ["Avner Gomes"],
-      "url": "https://avnergomes.github.io/portfolio/",
-      "sameAs": [
-        "https://www.linkedin.com/in/avnergomes/",
-        "https://github.com/avnergomes",
-        "https://www.upwork.com/freelancers/avnergomes"
-      ]
     }
     </script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -143,8 +127,26 @@
         .lang-fixed { top: 8px; right: 8px; }
       }
     </style>
+    <style>
+      .pr-gov-bar{background:#3f4e55;color:#fff;font:600 12px/1 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;letter-spacing:.06em}
+      .pr-gov-bar__inner{max-width:80rem;margin:0 auto;padding:0 1rem;min-height:40px;display:flex;align-items:center;justify-content:flex-start;gap:16px}
+      .pr-gov-bar a{color:#fff;text-decoration:none;display:inline-flex;align-items:center;min-height:40px}
+      .pr-gov-bar__org{position:relative;padding-left:17px;text-transform:uppercase;opacity:.9}.pr-gov-bar__org::before{content:"";position:absolute;left:0;top:12px;bottom:12px;width:1px;background:rgba(255,255,255,.4)}
+      .pr-gov-bar a:hover{opacity:1;text-decoration:underline;text-underline-offset:3px}
+      .pr-gov-bar a:focus-visible{outline:3px solid #ffbf47;outline-offset:2px}
+      .pr-gov-bar img{display:block;width:78px;height:21px}
+      @media (min-width:640px){.pr-gov-bar__inner{padding:0 1.5rem}}
+      @media (min-width:1024px){.pr-gov-bar__inner{padding:0 2rem}}
+      @media print{.pr-gov-bar{display:none}}
+    </style>
   </head>
   <body>
+    <div class="pr-gov-bar" role="complementary" aria-label="Barra institucional do Governo do Paraná">
+      <div class="pr-gov-bar__inner">
+        <a class="pr-gov-bar__marca" href="https://www.parana.pr.gov.br/" target="_blank" rel="noopener"><img src="/assets/gov/pr-gov-br.png" alt="Governo do Paraná" width="78" height="21" /></a>
+        <a class="pr-gov-bar__org" href="https://www.idrparana.pr.gov.br/" target="_blank" rel="noopener">IDR-Paraná</a>
+      </div>
+    </div>
     <div class="lang-fixed" data-i18n-switcher></div>
 
     <div id="root"></div>
