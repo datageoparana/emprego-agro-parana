@@ -2,7 +2,7 @@
 
 Dashboard de admissões, desligamentos, saldo e salários do emprego formal na agropecuária paranaense (CNAE seção A: divisões 01, 02 e 03), a partir dos microdados do **Novo CAGED (MTE)**, de 2020-01 ao último mês publicado. Sete abas temáticas com filtros regionais e cross-filter por clique em todos os gráficos, tabelas e no mapa.
 
-**🔗 [Acessar dashboard](https://avnergomes.github.io/emprego-agro-parana/)**
+**🔗 [Acessar dashboard](https://datageoparana.github.io/emprego-agro-parana/)**
 
 Parte do ecossistema **[Datageo Paraná](https://datageoparana.github.io)**.
 
@@ -88,4 +88,4 @@ O workflow `data-pipeline.yml` executa essas etapas e as checagens de consistên
 
 ## Licença
 
-Dados públicos (Novo CAGED/MTE). Dashboard desenvolvido por [Avner Gomes](https://avnergomes.github.io/portfolio/).
+Dados públicos (Novo CAGED/MTE). Dashboard em adoção pelo [IDR-Paraná](https://www.idrparana.pr.gov.br/).

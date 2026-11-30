@@ -22,5 +22,5 @@
 - RAIS/MTE (Relação Anual de Informações Sociais — Ministério do Trabalho e Emprego) Paraná dashboard — Emprego Agro Paraná
 
 ## Optional
-- [Sitemap](https://avnergomes.github.io/emprego-agro-parana/sitemap.xml)
+- [Sitemap](https://datageoparana.github.io/emprego-agro-parana/sitemap.xml)
 - [Parent hub: DataGeo Paraná](https://datageoparana.github.io/)
